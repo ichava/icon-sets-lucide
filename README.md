@@ -6,7 +6,7 @@
 
 No registry badge: `ichava/icon-sets-lucide` is not on Packagist, and installs come from the GitHub tags.
 
-> Lucide for the Ichava Laravel icon ecosystem: 2,356 SVGs, flat, vendored from `lucide-static` 1.72.0.
+> Lucide for the Ichava Laravel icon ecosystem: 2,465 SVGs, flat, vendored from `lucide-static` 1.84.0.
 
 Requires [`ichava/core`](https://github.com/ichava/core) `^0.1` on PHP `^8.4.1 || ^8.5` and Laravel `^13`.
 
