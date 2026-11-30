@@ -4,7 +4,7 @@
 
 ## What it ships
 
-2,313 SVGs, flat under `files/` -- see [Variants](variants.md). Counted from
+2,356 SVGs, flat under `files/` -- see [Variants](variants.md). Counted from
 the tracked files rather than quoted from prose:
 
 ```bash
