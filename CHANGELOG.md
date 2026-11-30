@@ -4,6 +4,10 @@ All notable changes to `ichava/icon-sets-lucide` follow [Keep a Changelog](https
 
 ## [Unreleased]
 
+### Fixed
+
+- The description, `ATTRIBUTION.md`, `docs/architecture.md`, `docs/attribution.md` and `docs/variants.md` named lucide-static 1.68.0 and 2,313 icons after the 1.72.0 sync (#6). They now say 1.72.0 and 2,356 files: 2,052 distinct icons (upstream `tags.json`) and 304 aliases. The licence text is unchanged at 1.72.0 (same SHA-256), and the two file-count floors in the tests rise to 2,356.
+
 ## [0.1.0] - 2026-11-13
 
 First release of `ichava/icon-sets-lucide`.

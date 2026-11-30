@@ -12,12 +12,12 @@ Simtabi LLC packages and redistributes the icons. It did not draw them and claim
 ## Lucide
 
 - **Project**: [Lucide](https://lucide.dev/), source [github.com/lucide-icons/lucide](https://github.com/lucide-icons/lucide)
-- **Vendored version**: 1.68.0, from the npm package `lucide-static` (`upstream.current_version` in `resources/assets/svg/config.json`)
-- **Licence**: ISC (with MIT for the Feather-derived icons), checked at 1.68.0; the file is also at [`resources/assets/svg/licenses/lucide/LICENSE`](resources/assets/svg/licenses/lucide/LICENSE), and its SHA-256 is recorded in `config.json` under `license.sha256`
+- **Vendored version**: 1.72.0, from the npm package `lucide-static` (`upstream.current_version` in `resources/assets/svg/config.json`)
+- **Licence**: ISC (with MIT for the Feather-derived icons), checked at 1.72.0; the file is also at [`resources/assets/svg/licenses/lucide/LICENSE`](resources/assets/svg/licenses/lucide/LICENSE), and its SHA-256 is recorded in `config.json` under `license.sha256`
 
 ISC and MIT both let you use, modify and redistribute the icons, on one condition: the copyright notices and permission notices below go with every copy. Lucide's file carries both, because about 150 of its icons are derived from Feather (MIT) and are listed in it. This file ships in the package so that condition holds wherever the package goes. If you copy the SVGs out of the package, copy this notice with them. Each upstream SVG opened with a one-line `@license` comment; core's sanitiser removes comments, so the files here carry none and the notice travels in this file instead.
 
-The upstream licence, verbatim from `LICENSE` in `lucide-static@1.68.0` (tag `1.68.0`):
+The upstream licence, verbatim from `LICENSE` in `lucide-static@1.72.0` (tag `1.72.0`):
 
 ```text
 ISC License
