@@ -6,6 +6,7 @@ All notable changes to `ichava/icon-sets-lucide` follow [Keep a Changelog](https
 
 ### Changed
 
+- Synced to lucide-static 1.84.0: 109 icons added and 63 changed, 2,465 files in all (2,151 distinct icons in upstream `tags.json`, 314 aliases). The description, `ATTRIBUTION.md` and the docs follow; the licence is unchanged at 1.84.0 (same SHA-256).
 - The README no longer shows a Packagist version badge. Packagist has no `ichava/icon-sets-lucide`, so the badge rendered as "invalid" and claimed an install path that does not exist; a line under the badges says installs come from the GitHub tags.
 
 ### Fixed

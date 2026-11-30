@@ -2,10 +2,10 @@
 
 *Reference.* How this pack's icons are laid out and addressed.
 
-`ichava/icon-sets-lucide` ships **2,356 icons in one style**, flat under `resources/assets/svg/files/`. There is no
+`ichava/icon-sets-lucide` ships **2,465 icons in one style**, flat under `resources/assets/svg/files/`. There is no
 variant directory, so an icon's path is its name: `ichava/icon-sets-lucide::<name>`.
 
-Every icon is drawn on a 24×24 grid as a 2px stroke with round caps and joins, `fill="none"` and `stroke="currentColor"`. Lucide has no filled or alternative weights, which is why the pack has one style. Of the 2,356 files, 2,052 are distinct icons (the entries in upstream's `tags.json`) and 304 are aliases: older names `lucide-static` still ships as files with the same drawing, such as `home` beside `house`. They are kept so code written against either name works.
+Every icon is drawn on a 24×24 grid as a 2px stroke with round caps and joins, `fill="none"` and `stroke="currentColor"`. Lucide has no filled or alternative weights, which is why the pack has one style. Of the 2,465 files, 2,151 are distinct icons (the entries in upstream's `tags.json`) and 314 are aliases: older names `lucide-static` still ships as files with the same drawing, such as `home` beside `house`. They are kept so code written against either name works.
 
 ## Examples
 

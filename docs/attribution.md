@@ -4,7 +4,7 @@
 
 ## Upstream
 
-[Lucide](https://lucide.dev/) is made by Lucide Icons and Contributors. Source: [github.com/lucide-icons/lucide](https://github.com/lucide-icons/lucide). This pack vendors 1.72.0, from the npm package `lucide-static`; the version is recorded in `resources/assets/svg/config.json` under `upstream.current_version` and nowhere else.
+[Lucide](https://lucide.dev/) is made by Lucide Icons and Contributors. Source: [github.com/lucide-icons/lucide](https://github.com/lucide-icons/lucide). This pack vendors 1.84.0, from the npm package `lucide-static`; the version is recorded in `resources/assets/svg/config.json` under `upstream.current_version` and nowhere else.
 
 ## Licence
 
