@@ -1,9 +1,10 @@
 # ichava/icon-sets-lucide
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-lucide)](https://packagist.org/packages/ichava/icon-sets-lucide)
 [![Tests](https://github.com/ichava/icon-sets-lucide/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-lucide/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-lucide/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-lucide/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-lucide` is not on Packagist, and installs come from the GitHub tags.
 
 > Lucide for the Ichava Laravel icon ecosystem: 2,356 SVGs, flat, vendored from `lucide-static` 1.72.0.
 
